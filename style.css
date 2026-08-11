@@ -1,0 +1,61 @@
+/* --- Global Base Styles & Design Tokens --- */
+:root {
+  --bg-dark: #0f0e11;
+  --bg-card: #151418;
+  --text-main: #f3f3f5;
+  --text-muted: #8e8d94;
+  --text-dim: #5c5b62;
+  --accent-gold: #c89d5c;
+  --accent-gold-dark: #9a7337;
+  --accent-tan: #bca487;
+  --border-color: #26242b;
+  --border-light: #383540;
+
+  --font-serif-primary: 'Bodoni Moda', 'Playfair Display', serif;
+  --font-serif-secondary: 'Cormorant Garamond', 'Playfair Display', serif;
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.page-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+}
+
+/* Typography Utilities */
+.serif-text {
+  font-family: var(--font-serif-primary);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
